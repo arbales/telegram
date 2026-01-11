@@ -1,0 +1,16 @@
+.container
+  %h1 Send a Telegram
+
+  - if defined?(@error)
+    .error{_: 'on load wait 3s then remove me'}= @error
+
+  %form{action: '/fax/send', method: 'post', _: 'on htmx:afterRequest if event.detail.successful remove .error'}
+    .form-group
+      %label{for: 'sender'} From:
+      %input#sender{type: 'text', name: 'sender', placeholder: 'Your name', required: true, autofocus: true}
+
+    .form-group
+      %label{for: 'message'} Message:
+      %textarea#message{name: 'message', placeholder: 'Type your message here...', rows: 10, required: true}
+
+    %button.submit{type: 'submit'} Send Telegram

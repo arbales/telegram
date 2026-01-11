@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.fax.service</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/austin/.rbenv/shims/bundle</string>
+        <string>exec</string>
+        <string>rackup</string>
+        <string>-p</string>
+        <string>5011</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/austin/Workspace/fax</string>
+
+    <key>RunAtLoad</key>
+    <true/>
+
+    <key>KeepAlive</key>
+    <true/>
+
+    <key>StandardOutPath</key>
+    <string>/Users/austin/Workspace/fax/logs/fax-service.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/Users/austin/Workspace/fax/logs/fax-service-error.log</string>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/Users/austin/.rbenv/shims:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+        <key>RBENV_VERSION</key>
+        <string>3.4.2</string>
+    </dict>
+
+    <key>ProcessType</key>
+    <string>Interactive</string>
+</dict>
+</plist>
